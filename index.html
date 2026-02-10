@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+    <title>السيرة الذاتية — ماجد عامر رداد السفياني</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --primary: #22042C;
+        --secondary: #C7A969;
+        --page-bg: #f3f4f6;
+      }
+      
+      body {
+        font-family: 'Tajawal', sans-serif;
+        background-color: var(--page-bg);
+        margin: 0;
+        padding: 0;
+        -webkit-print-color-adjust: exact;
+      }
+
+      /* حاوية السيرة الذاتية - صفحة واحدة مستمرة */
+      .cv-container {
+        background: white;
+        position: relative;
+        box-sizing: border-box;
+        margin: 40px auto;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 210mm;
+        min-height: 100vh;
+        padding: 15mm 12mm;
+      }
+
+      @media (max-width: 1023px) {
+        .cv-container {
+          width: 95%;
+          margin: 20px auto;
+          padding: 20px 15px;
+          border-radius: 12px;
+        }
+      }
+
+      @media print {
+        @page {
+          size: A4;
+          margin: 10mm;
+        }
+        body {
+          background-color: white !important;
+          padding: 0 !important;
+          margin: 0 !important;
+        }
+        .cv-container {
+          margin: 0 !important;
+          box-shadow: none !important;
+          width: 100% !important;
+          max-width: none !important;
+          padding: 0 !important;
+          border: none !important;
+        }
+        .no-print {
+          display: none !important;
+        }
+        .section-break {
+          break-inside: avoid;
+        }
+      }
+
+      .font-poppins {
+        font-family: 'Poppins', sans-serif;
+      }
+
+      .avoid-break {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--primary);
+        border-radius: 4px;
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@^19.2.3",
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
